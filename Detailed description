@@ -1,0 +1,33 @@
+# Joystick Controlled LED Brightness
+
+## Description
+This project controls LED brightness using a joystick.
+
+## Concept
+- Joystick gives analog input (0–1023)
+- Arduino maps it to PWM (0–255)
+- LED brightness changes accordingly
+
+## Components Used
+- Arduino Uno
+- Joystick Module
+- LED
+- 220Ω Resistor
+
+## Connections
+- VRx → A0
+- LED → Pin 9
+- VCC → 5V
+- GND → GND
+
+## Code Logic
+- Read analog value using `analogRead()`
+- Convert using `map()`
+- Control LED using `analogWrite()`
+
+## 🎯 Outcome
+Smooth brightness control using joystick movement.
+
+## 🚀 Future Improvements
+- Add Y-axis control
+- Use it to control motor speed
