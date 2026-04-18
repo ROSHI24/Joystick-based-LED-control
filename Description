@@ -1,0 +1,10 @@
+This project demonstrates real-time control of LED brightness using a joystick module and Arduino.
+
+The joystick provides analog input (0–1023), which is processed and mapped to a PWM output range (0–255). This mapped signal is then used to control the brightness of an LED.
+
+This project helps in understanding:
+- Analog input reading using analogRead()
+- Signal scaling using map()
+- PWM-based output control using analogWrite()
+
+It serves as a foundational step toward controlling actuators like motors in robotics systems.
